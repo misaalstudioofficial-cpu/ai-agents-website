@@ -1,0 +1,8 @@
+{
+  "description": "A website where a visitor submits a requirement and AI agents prepare a result, starting with a YouTube channel planner service.",
+  "entry": "client/dist/index.html",
+  "name": "AI Agents Website",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ai-agents-website"
+}

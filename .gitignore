@@ -1,0 +1,17 @@
+node_modules/
+dist/
+client/dist/
+server/dist/
+.space-build/
+.space-build-cvm/
+.harness/
+audits/
+blobs/
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store

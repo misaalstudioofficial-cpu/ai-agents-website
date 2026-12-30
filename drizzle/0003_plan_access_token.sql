@@ -1,0 +1,1 @@
+ALTER TABLE plans ADD COLUMN access_token TEXT NOT NULL DEFAULT '';
